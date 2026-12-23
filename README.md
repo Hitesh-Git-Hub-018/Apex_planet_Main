@@ -113,7 +113,7 @@ Claude AI was used as a supporting tool for analytical planning, coding assistan
 ## Connect With Me
 
 - **GitHub:** [GitHub Profile](https://github.com/Hitesh-Git-Hub-018)
-- **LinkedIn:** [LinkedIn Profile](www.linkedin.com/in/hiteshdtu)
+- **LinkedIn:** [LinkedIn Profile](https://www.linkedin.com/in/hiteshdtu/)
 
 ---
 
